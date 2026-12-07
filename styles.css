@@ -184,6 +184,46 @@ textarea {
   color: var(--line);
 }
 
+.icon-toggle {
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--ink-muted);
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+}
+
+.icon-toggle:hover {
+  border-color: var(--ink-soft);
+  color: var(--ink);
+  transform: translateY(-1px);
+}
+
+.icon-toggle svg {
+  width: 16px;
+  height: 16px;
+}
+
+[data-theme="light"] .icon-toggle .icon-moon {
+  display: none;
+}
+
+[data-theme="dark"] .icon-toggle .icon-sun {
+  display: none;
+}
+
+.scroll-progress {
+  height: 2px;
+  width: 0%;
+  background: var(--accent);
+  transition: width 0.08s linear;
+}
+
 .menu-toggle {
   display: none;
   border: 1px solid var(--line);
@@ -360,6 +400,98 @@ textarea {
   text-underline-offset: 3px;
 }
 
+/* Interactive Role Fit Explorer */
+.role-explorer {
+  margin-top: 1.75rem;
+  padding: 1.15rem 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.role-explorer-label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+  margin-bottom: 0.65rem;
+}
+
+.role-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 0.95rem;
+}
+
+.role-tab {
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--ink-muted);
+  padding: 0.36rem 0.72rem;
+  border-radius: 5px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.role-tab:hover {
+  border-color: var(--ink-soft);
+  color: var(--ink);
+}
+
+.role-tab.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+.role-panel-summary {
+  margin: 0 0 0.85rem;
+  font-size: 0.91rem;
+  color: var(--ink-muted);
+  line-height: 1.58;
+}
+
+.role-panel-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.role-panel-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.role-tag {
+  font-size: 0.76rem;
+  font-weight: 500;
+  padding: 0.2rem 0.55rem;
+  border-radius: 4px;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.role-cta-link {
+  border: 0;
+  background: transparent;
+  padding: 0.2rem 0;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.role-cta-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 /* Education & Organization Rows */
 .entry-list {
   display: grid;
@@ -460,6 +592,12 @@ textarea {
   border-bottom-color: var(--ink);
 }
 
+.skills-counter {
+  margin: 0.9rem 0 0;
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+}
+
 .skills-columns {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -469,22 +607,58 @@ textarea {
 .skill-item {
   padding-bottom: 1.15rem;
   border-bottom: 1px solid var(--line);
+  cursor: pointer;
+  transition: border-color 0.15s ease;
+}
+
+.skill-item:hover,
+.skill-item:focus-visible {
+  border-bottom-color: var(--ink-soft);
+  outline: none;
 }
 
 .skill-item.is-hidden {
   display: none;
 }
 
+.skill-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.3rem;
+}
+
 .skill-item h3 {
-  margin: 0 0 0.3rem;
+  margin: 0;
   font-size: 0.96rem;
   font-weight: 600;
+}
+
+.skill-toggle-ind {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+  flex-shrink: 0;
 }
 
 .skill-item p {
   margin: 0;
   font-size: 0.89rem;
   color: var(--ink-soft);
+}
+
+.skill-extra {
+  display: none;
+  margin-top: 0.55rem !important;
+  padding-left: 0.65rem;
+  border-left: 2px solid var(--accent);
+  color: var(--ink-muted) !important;
+  font-size: 0.85rem !important;
+}
+
+.skill-item.is-open .skill-extra {
+  display: block;
 }
 
 /* Contact Section */
@@ -556,6 +730,31 @@ textarea {
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: 6px;
+}
+
+.form-templates {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.tpl-btn {
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--ink-muted);
+  border-radius: 4px;
+  padding: 0.25rem 0.55rem;
+  font-size: 0.76rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.tpl-btn:hover,
+.tpl-btn.active {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
 }
 
 .field {
@@ -723,6 +922,16 @@ textarea {
     padding: 0.25rem 0.45rem;
   }
 
+  .icon-toggle {
+    width: 28px;
+    height: 28px;
+  }
+
+  .icon-toggle svg {
+    width: 14px;
+    height: 14px;
+  }
+
   .site-nav {
     position: absolute;
     top: 56px;
@@ -844,6 +1053,19 @@ textarea {
     font-size: 0.9rem;
   }
 
+  .role-explorer {
+    padding: 0.95rem 1rem;
+  }
+
+  .role-tab {
+    font-size: 0.78rem;
+    padding: 0.32rem 0.62rem;
+  }
+
+  .skills-counter {
+    margin-top: 0.5rem;
+  }
+
   .entry-list {
     gap: 1rem;
   }
@@ -929,14 +1151,20 @@ textarea {
   }
 
   body {
-    padding: 11mm 14mm;
-    font-size: 9pt;
-    line-height: 1.45;
+    padding: 9mm 12mm;
+    font-size: 8.6pt;
+    line-height: 1.38;
   }
 
   .site-header,
+  .scroll-progress,
   .hero-actions,
+  .hero-photo figcaption,
+  .role-explorer,
   .tab-filters,
+  .skills-counter,
+  .skill-toggle-ind,
+  .skill-extra,
   #kontak,
   .site-footer,
   .toast {
@@ -952,10 +1180,10 @@ textarea {
   /* Print Hero */
   .hero {
     display: grid;
-    grid-template-columns: 1fr 82pt;
-    gap: 16pt;
+    grid-template-columns: 1fr 74pt;
+    gap: 14pt;
     align-items: start;
-    padding: 0 0 10pt;
+    padding: 0 0 8pt;
     border-bottom: 1.5pt solid #162a45;
   }
 
@@ -964,27 +1192,27 @@ textarea {
   }
 
   .hero-kicker {
-    font-size: 7.8pt;
-    margin: 0 0 3pt;
+    font-size: 7.5pt;
+    margin: 0 0 2pt;
     color: #475569;
   }
 
   .hero-name {
-    font-size: 20pt;
-    line-height: 1.1;
-    margin: 0 0 3pt;
+    font-size: 19pt;
+    line-height: 1.08;
+    margin: 0 0 2.5pt;
     color: #111827;
   }
 
   .hero-role {
-    font-size: 9.8pt;
-    margin: 0 0 6pt;
+    font-size: 9.4pt;
+    margin: 0 0 4.5pt;
     color: #162a45;
   }
 
   .hero-summary {
-    font-size: 8.4pt;
-    line-height: 1.42;
+    font-size: 8.1pt;
+    line-height: 1.38;
     margin: 0;
     color: #334155;
     max-width: none;
@@ -992,70 +1220,63 @@ textarea {
 
   .hero-photo {
     order: 0;
-    max-width: 82pt;
+    max-width: 74pt;
     margin: 0;
   }
 
   .hero-photo img {
-    width: 82pt;
-    height: 109pt;
+    width: 74pt;
+    height: 96pt;
     object-fit: cover;
     object-position: top center;
     border-radius: 3pt;
     border: 1pt solid #cbd5e1;
   }
 
-  .hero-photo figcaption {
-    margin-top: 3pt;
-    font-size: 7pt;
-    line-height: 1.3;
-    color: #475569;
-  }
-
   /* Print Sections */
   .section-block {
     display: grid;
-    grid-template-columns: 98pt 1fr;
-    gap: 14pt;
-    padding: 8.5pt 0;
-    border-top: 1pt solid #cbd5e1;
+    grid-template-columns: 88pt 1fr;
+    gap: 12pt;
+    padding: 6.5pt 0;
+    border-top: 0.75pt solid #cbd5e1;
     break-inside: avoid;
   }
 
   .section-rail h2 {
-    font-size: 7.8pt;
+    font-size: 7.5pt;
     color: #162a45;
   }
 
   .section-body > p {
-    font-size: 8.3pt;
-    line-height: 1.42;
-    margin: 0 0 4.5pt;
+    font-size: 8pt;
+    line-height: 1.38;
+    margin: 0 0 3.5pt;
     color: #334155;
     max-width: none;
   }
 
   .lead-text {
-    font-size: 8.5pt !important;
+    font-size: 8.15pt !important;
     color: #111827 !important;
   }
 
   /* Compact 2-Column Personal Info Grid */
   .info-table {
-    margin-top: 6pt;
-    padding-top: 6pt;
+    margin-top: 4.5pt;
+    padding-top: 4.5pt;
     border-top: 0.75pt solid #e2e8f0;
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 4pt 14pt;
+    gap: 3pt 12pt;
   }
 
   .info-table > div {
     display: block;
     border-bottom: 0;
-    padding: 1.5pt 0;
-    font-size: 8.2pt;
-    line-height: 1.32;
+    padding: 1pt 0;
+    font-size: 7.9pt;
+    line-height: 1.28;
   }
 
   .info-table > div:last-child {
@@ -1063,11 +1284,11 @@ textarea {
   }
 
   .info-table dt {
-    font-size: 7pt;
+    font-size: 6.7pt;
     text-transform: uppercase;
     letter-spacing: 0.04em;
     color: #64748b;
-    margin-bottom: 1pt;
+    margin-bottom: 0.5pt;
   }
 
   .info-table dd {
@@ -1077,49 +1298,49 @@ textarea {
 
   /* Education & Organization */
   .entry-list {
-    gap: 6pt;
+    gap: 4.5pt;
   }
 
   .entry-row {
-    grid-template-columns: 74pt 1fr;
-    gap: 10pt;
+    grid-template-columns: 68pt 1fr;
+    gap: 8pt;
     break-inside: avoid;
   }
 
   .entry-period {
-    font-size: 8pt;
+    font-size: 7.8pt;
     color: #475569;
   }
 
   .entry-detail h3 {
-    font-size: 9pt;
+    font-size: 8.6pt;
     color: #111827;
   }
 
   .entry-note-badge {
-    font-size: 7.2pt;
-    padding: 1pt 5pt;
+    font-size: 7pt;
+    padding: 0.5pt 4.5pt;
     background: #eef2f6;
     color: #162a45;
   }
 
   .entry-sub {
-    font-size: 8.2pt;
-    margin: 1pt 0 2pt;
+    font-size: 7.9pt;
+    margin: 0.5pt 0 1.5pt;
     color: #334155;
   }
 
   .entry-desc {
-    font-size: 8pt;
-    line-height: 1.38;
+    font-size: 7.7pt;
+    line-height: 1.32;
     color: #475569;
     max-width: none;
   }
 
   .sub-block-title {
-    margin: 8pt 0 5pt;
-    padding-top: 6pt;
-    font-size: 7.8pt;
+    margin: 5.5pt 0 3.5pt;
+    padding-top: 4.5pt;
+    font-size: 7.5pt;
     border-top: 0.75pt solid #e2e8f0;
     color: #162a45;
   }
@@ -1132,24 +1353,28 @@ textarea {
   .skills-columns {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 5pt 14pt;
+    gap: 3.5pt 12pt;
   }
 
   .skill-item {
-    padding-bottom: 4.5pt;
+    padding-bottom: 3pt;
     border-bottom: 0.75pt solid #e2e8f0;
     break-inside: avoid;
   }
 
+  .skill-head {
+    margin-bottom: 1pt;
+  }
+
   .skill-item h3 {
-    font-size: 8.4pt;
-    margin: 0 0 1.5pt;
+    font-size: 8pt;
+    margin: 0;
     color: #111827;
   }
 
   .skill-item p {
-    font-size: 7.7pt;
-    line-height: 1.32;
+    font-size: 7.25pt;
+    line-height: 1.26;
     color: #475569;
   }
 }

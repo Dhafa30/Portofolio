@@ -53,12 +53,18 @@
 
         <button
           type="button"
-          class="text-btn"
+          class="icon-toggle"
           id="theme-toggle"
-          aria-label="Ubah tampilan warna"
-          data-i18n="nav.theme"
+          aria-label="Mode Terang"
+          title="Mode Terang"
         >
-          Gelap
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
         </button>
 
         <button type="button" class="text-btn print-trigger" data-i18n="nav.print">
@@ -77,6 +83,7 @@
         </button>
       </div>
     </div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
   </header>
 
   <main id="main-content" class="wrap">
@@ -106,15 +113,22 @@
           </a>
           <button
             type="button"
-            class="btn btn-outline copy-email-btn"
-            data-email="mdhafam3004@gmail.com"
+            class="btn btn-outline copy-btn"
+            data-copy="mdhafam3004@gmail.com"
+            data-label="Email"
             data-i18n="hero.email"
           >
             Salin Email
           </button>
-          <button type="button" class="btn btn-plain print-trigger" data-i18n="hero.print">
-            Simpan PDF
-          </button>
+          <a
+            href="assets/CV-Muhammad-Dhafa-Mahardhika.pdf"
+            download="CV-Muhammad-Dhafa-Mahardhika.pdf"
+            class="btn btn-outline"
+            id="download-cv-btn"
+            data-i18n="hero.download"
+          >
+            Download CV (PDF)
+          </a>
         </div>
       </div>
 
@@ -166,6 +180,29 @@
             <dd data-i18n="profile.rolesVal">Staff Administrasi, Pengolahan &amp; Input Data, Document Control, IT Support</dd>
           </div>
         </dl>
+
+        <!-- Interactive Role Fit Explorer (screen only) -->
+        <div class="role-explorer" id="role-explorer">
+          <div class="role-explorer-head">
+            <span class="role-explorer-label" data-i18n="roles.title">Pilih posisi untuk melihat kecocokan saya:</span>
+            <div class="role-tabs" role="tablist" aria-label="Kecocokan Posisi">
+              <button type="button" class="role-tab active" data-role="admin" role="tab" aria-selected="true" data-i18n="roles.admin">Staff Administrasi</button>
+              <button type="button" class="role-tab" data-role="data" role="tab" aria-selected="false" data-i18n="roles.data">Pengolahan Data</button>
+              <button type="button" class="role-tab" data-role="doc" role="tab" aria-selected="false" data-i18n="roles.doc">Document Control</button>
+              <button type="button" class="role-tab" data-role="it" role="tab" aria-selected="false" data-i18n="roles.it">IT &amp; Database</button>
+            </div>
+          </div>
+
+          <div class="role-panel" id="role-panel">
+            <p class="role-panel-summary" id="role-summary"></p>
+            <div class="role-panel-footer">
+              <div class="role-panel-tags" id="role-tags"></div>
+              <button type="button" class="role-cta-link" id="role-apply-btn" data-i18n="roles.cta">
+                Hubungi untuk posisi ini →
+              </button>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -241,58 +278,99 @@
           <button type="button" class="tab-btn" data-filter="tech" role="tab" aria-selected="false" data-i18n="skills.tech">Teknologi &amp; Data</button>
           <button type="button" class="tab-btn" data-filter="soft" role="tab" aria-selected="false" data-i18n="skills.soft">Soft Skills</button>
         </div>
+        <p class="skills-counter" id="skills-counter"></p>
       </div>
 
       <div class="section-body">
         <div class="skills-columns" id="skills-list">
-          <article class="skill-item" data-category="admin">
-            <h3 data-i18n="skills.s1Title">Administrasi &amp; Kearsipan</h3>
+          <article class="skill-item" data-category="admin" tabindex="0" role="button" aria-expanded="false">
+            <div class="skill-head">
+              <h3 data-i18n="skills.s1Title">Administrasi &amp; Kearsipan</h3>
+              <span class="skill-toggle-ind" aria-hidden="true">+</span>
+            </div>
             <p data-i18n="skills.s1Desc">Pengelolaan dokumen masuk/keluar, pengelompokan arsip fisik maupun digital, serta kerapian dokumentasi kantor.</p>
+            <p class="skill-extra" data-i18n="skills.s1Extra">Siap menangani penomoran surat, indeks arsip kronologis/abjad, dan penataan berkas digital agar cepat ditemukan saat audit.</p>
           </article>
 
-          <article class="skill-item" data-category="admin">
-            <h3 data-i18n="skills.s2Title">Korespondensi &amp; Surat-menyurat</h3>
+          <article class="skill-item" data-category="admin" tabindex="0" role="button" aria-expanded="false">
+            <div class="skill-head">
+              <h3 data-i18n="skills.s2Title">Korespondensi &amp; Surat-menyurat</h3>
+              <span class="skill-toggle-ind" aria-hidden="true">+</span>
+            </div>
             <p data-i18n="skills.s2Desc">Penyusunan surat dinas, memo internal, dan komunikasi tertulis formal sesuai tata naskah perkantoran.</p>
+            <p class="skill-extra" data-i18n="skills.s2Extra">Menguasai format surat resmi, email bisnis profesional, surat keterangan, dan notulensi/berita acara rapat.</p>
           </article>
 
-          <article class="skill-item" data-category="admin">
-            <h3 data-i18n="skills.s3Title">Microsoft Word, Excel, PowerPoint</h3>
+          <article class="skill-item" data-category="admin" tabindex="0" role="button" aria-expanded="false">
+            <div class="skill-head">
+              <h3 data-i18n="skills.s3Title">Microsoft Word, Excel, PowerPoint</h3>
+              <span class="skill-toggle-ind" aria-hidden="true">+</span>
+            </div>
             <p data-i18n="skills.s3Desc">Pemformatan dokumen di Word, pengolahan data &amp; tabel di Excel, serta pembuatan materi presentasi di PowerPoint.</p>
+            <p class="skill-extra" data-i18n="skills.s3Extra">Mail merge &amp; styling laporan di Word, formula rekap/tabel terstruktur di Excel, dan slide ringkas yang mudah dipresentasikan.</p>
           </article>
 
-          <article class="skill-item" data-category="admin">
-            <h3 data-i18n="skills.s4Title">Penyusunan Laporan</h3>
+          <article class="skill-item" data-category="admin" tabindex="0" role="button" aria-expanded="false">
+            <div class="skill-head">
+              <h3 data-i18n="skills.s4Title">Penyusunan Laporan</h3>
+              <span class="skill-toggle-ind" aria-hidden="true">+</span>
+            </div>
             <p data-i18n="skills.s4Desc">Merangkum data dan catatan operasional menjadi laporan berkala yang jelas dan mudah ditinjau.</p>
+            <p class="skill-extra" data-i18n="skills.s4Extra">Terbiasa menyusun rekapitulasi harian/bulanan dengan ringkasan poin utama agar memudahkan pengambilan keputusan atasan.</p>
           </article>
 
-          <article class="skill-item" data-category="tech">
-            <h3 data-i18n="skills.s5Title">Dasar Pemrograman &amp; Basis Data</h3>
+          <article class="skill-item" data-category="tech" tabindex="0" role="button" aria-expanded="false">
+            <div class="skill-head">
+              <h3 data-i18n="skills.s5Title">Dasar Pemrograman &amp; Basis Data</h3>
+              <span class="skill-toggle-ind" aria-hidden="true">+</span>
+            </div>
             <p data-i18n="skills.s5Desc">Memahami logika pemrograman, struktur tabel relasional, dan pengelolaan dasar basis data dari studi S1 Informatika.</p>
+            <p class="skill-extra" data-i18n="skills.s5Extra">Memahami dasar SQL/relasi tabel, logika alur sistem informasi, serta cepat beradaptasi dengan software internal kantor.</p>
           </article>
 
-          <article class="skill-item" data-category="tech">
-            <h3 data-i18n="skills.s6Title">Pengolahan &amp; Input Data</h3>
+          <article class="skill-item" data-category="tech" tabindex="0" role="button" aria-expanded="false">
+            <div class="skill-head">
+              <h3 data-i18n="skills.s6Title">Pengolahan &amp; Input Data</h3>
+              <span class="skill-toggle-ind" aria-hidden="true">+</span>
+            </div>
             <p data-i18n="skills.s6Desc">Entri data dengan ketelitian tinggi, pemeriksaan ulang keakuratan data, dan penataan data agar siap pakai.</p>
+            <p class="skill-extra" data-i18n="skills.s6Extra">Menjaga konsistensi format input, mendeteksi duplikasi atau kesalahan penulisan, dan memverifikasi kelengkapan data.</p>
           </article>
 
-          <article class="skill-item" data-category="soft">
-            <h3 data-i18n="skills.ss1Title">Disiplin &amp; Tepat Waktu</h3>
+          <article class="skill-item" data-category="soft" tabindex="0" role="button" aria-expanded="false">
+            <div class="skill-head">
+              <h3 data-i18n="skills.ss1Title">Disiplin &amp; Tepat Waktu</h3>
+              <span class="skill-toggle-ind" aria-hidden="true">+</span>
+            </div>
             <p data-i18n="skills.ss1Desc">Konsisten menjaga jadwal kerja, ketepatan tenggat waktu, dan kepatuhan pada prosedur tim.</p>
+            <p class="skill-extra" data-i18n="skills.ss1Extra">Terbiasa menjaga ritme kerja teratur sejak masa organisasi Taekwondo dan perkuliahan dengan capaian IPK 3,87.</p>
           </article>
 
-          <article class="skill-item" data-category="soft">
-            <h3 data-i18n="skills.ss2Title">Kerja Tim &amp; Komunikasi</h3>
+          <article class="skill-item" data-category="soft" tabindex="0" role="button" aria-expanded="false">
+            <div class="skill-head">
+              <h3 data-i18n="skills.ss2Title">Kerja Tim &amp; Komunikasi</h3>
+              <span class="skill-toggle-ind" aria-hidden="true">+</span>
+            </div>
             <p data-i18n="skills.ss2Desc">Terbiasa berkoordinasi dengan rekan kerja secara sopan, jelas, dan kooperatif.</p>
+            <p class="skill-extra" data-i18n="skills.ss2Extra">Mampu menyampaikan perkembangan pekerjaan secara ringkas serta menjadi penghubung antara tim operasional dan teknis.</p>
           </article>
 
-          <article class="skill-item" data-category="soft">
-            <h3 data-i18n="skills.ss3Title">Cepat Belajar &amp; Adaptif</h3>
+          <article class="skill-item" data-category="soft" tabindex="0" role="button" aria-expanded="false">
+            <div class="skill-head">
+              <h3 data-i18n="skills.ss3Title">Cepat Belajar &amp; Adaptif</h3>
+              <span class="skill-toggle-ind" aria-hidden="true">+</span>
+            </div>
             <p data-i18n="skills.ss3Desc">Mudah menyesuaikan diri dengan sistem kerja baru, perangkat lunak perusahaan, dan arahan atasan.</p>
+            <p class="skill-extra" data-i18n="skills.ss3Extra">Siap mempelajari SOP baru, tools ERP/administrasi perusahaan, maupun tugas lintas fungsi sesuai kebutuhan tim.</p>
           </article>
 
-          <article class="skill-item" data-category="soft">
-            <h3 data-i18n="skills.ss4Title">Teliti &amp; Bertanggung Jawab</h3>
+          <article class="skill-item" data-category="soft" tabindex="0" role="button" aria-expanded="false">
+            <div class="skill-head">
+              <h3 data-i18n="skills.ss4Title">Teliti &amp; Bertanggung Jawab</h3>
+              <span class="skill-toggle-ind" aria-hidden="true">+</span>
+            </div>
             <p data-i18n="skills.ss4Desc">Memeriksa ulang setiap hasil pekerjaan untuk menjaga akurasi serta menyelesaikan tugas hingga tuntas.</p>
+            <p class="skill-extra" data-i18n="skills.ss4Extra">Selalu melakukan pengecekan ulang angka, ejaan, dan kelengkapan dokumen sebelum diserahkan kepada atasan atau klien.</p>
           </article>
         </div>
       </div>
@@ -312,13 +390,16 @@
           <ul class="contact-list">
             <li>
               <span data-i18n="contact.waLbl">WhatsApp / Telepon</span>
-              <a href="https://wa.me/6282298949954" target="_blank" rel="noopener noreferrer">0822-9894-9954</a>
+              <div class="inline-copy">
+                <a href="https://wa.me/6282298949954" target="_blank" rel="noopener noreferrer">0822-9894-9954</a>
+                <button type="button" class="mini-copy copy-btn" data-copy="082298949954" data-label="Nomor" data-i18n="contact.copy">Salin</button>
+              </div>
             </li>
             <li>
               <span>Email</span>
               <div class="inline-copy">
                 <a href="mailto:mdhafam3004@gmail.com">mdhafam3004@gmail.com</a>
-                <button type="button" class="mini-copy copy-email-btn" data-email="mdhafam3004@gmail.com" data-i18n="contact.copy">Salin</button>
+                <button type="button" class="mini-copy copy-btn" data-copy="mdhafam3004@gmail.com" data-label="Email" data-i18n="contact.copy">Salin</button>
               </div>
             </li>
             <li>
@@ -333,6 +414,12 @@
         </div>
 
         <form class="quick-form" id="recruiter-form">
+          <div class="form-templates" role="group" aria-label="Template Pesan Cepat">
+            <button type="button" class="tpl-btn" data-tpl="interview" data-i18n="contact.tplInterview">Undangan Interview</button>
+            <button type="button" class="tpl-btn" data-tpl="admin" data-i18n="contact.tplAdmin">Lowongan Admin</button>
+            <button type="button" class="tpl-btn" data-tpl="it" data-i18n="contact.tplIt">Lowongan IT / Data</button>
+          </div>
+
           <div class="field">
             <label for="sender-name" data-i18n="contact.nameLbl">Nama / HRD</label>
             <input type="text" id="sender-name" name="name" placeholder="Nama Anda" required />
