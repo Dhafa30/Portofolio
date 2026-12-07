@@ -2,56 +2,47 @@
   const TRANSLATIONS = {
     id: {
       skip: "Lewati ke konten utama",
-      "nav.profile": "Profil",
-      "nav.education": "Pendidikan",
+      "nav.about": "Tentang",
+      "nav.focus": "Keahlian Utama",
       "nav.certificates": "Sertifikat",
-      "nav.skills": "Keahlian",
+      "nav.education": "Pendidikan",
       "nav.contact": "Kontak",
       "nav.print": "Cetak CV",
-      "hero.kicker": "Jakarta Timur · Terbuka untuk peluang kerja penuh waktu",
+      "hero.greeting": "HALO, SAYA",
       "hero.role": "Fresh Graduate S1 Informatika · Administrasi Perkantoran (OTKP)",
       "hero.summary":
-        "Lulusan S1 Informatika Universitas Bina Sarana Informatika (IPK 3,87/4,00) dengan latar belakang SMK Otomatisasi dan Tata Kelola Perkantoran. Menguasai dasar administrasi perkantoran, pengolahan data, serta pemrograman dan basis data dasar untuk mendukung operasional kerja yang rapi dan efisien.",
+        "Lulusan S1 Informatika Universitas Bina Sarana Informatika (IPK 3,87/4,00) dengan latar belakang SMK Otomatisasi dan Tata Kelola Perkantoran. Menguasai administrasi perkantoran, pengolahan data, serta dasar pemrograman, basis data, dan jaringan.",
       "hero.wa": "WhatsApp · 0822-9894-9954",
-      "hero.email": "Salin Email",
       "hero.download": "Download CV (PDF)",
-      "hero.caption": "S1 Informatika (IPK 3,87) · Jatinegara, Jakarta Timur",
-      "profile.heading": "Profil &amp; Data Diri",
-      "profile.p1":
+      "about.heading": "TENTANG SAYA",
+      "about.p1":
         "Saya memadukan keterampilan administratif dari pendidikan kejuruan OTKP dengan pemahaman sistem informasi dari program studi S1 Informatika. Terbiasa bekerja dengan teliti dalam pengarsipan dokumen, korespondensi surat-menyurat, entri dan pengolahan data, serta penyusunan laporan.",
-      "profile.p2":
-        "Di luar akademik, keaktifan saya di ekstrakurikuler Taekwondo membentuk kedisiplinan, ketepatan waktu, dan kerja sama tim yang baik. Saya siap beradaptasi cepat dengan budaya dan alur kerja perusahaan.",
-      "profile.dobLbl": "Tempat, Tanggal Lahir",
-      "profile.dobVal": "Jakarta, 30 November 2004",
-      "profile.phoneLbl": "Telepon / WhatsApp",
-      "profile.addrLbl": "Alamat",
-      "profile.rolesLbl": "Posisi yang Diminati",
-      "profile.rolesVal":
-        "Staff Administrasi, Pengolahan &amp; Input Data, Document Control, IT Support",
-      "roles.title": "Pilih posisi untuk melihat kecocokan saya:",
+      "about.p2":
+        "Di luar akademik, keaktifan di ekstrakurikuler Taekwondo membentuk kedisiplinan, ketepatan waktu, dan kerja sama tim. Siap beradaptasi cepat dan berkontribusi sejak hari pertama.",
+      "about.hireBtn": "Hubungi Saya",
+      "about.dobLbl": "Tempat, Tgl Lahir",
+      "about.dobVal": "Jakarta, 30 November 2004",
+      "about.phoneLbl": "Telepon / WA",
+      "about.addrLbl": "Alamat",
+      "offer.heading": "FOKUS &amp; KEUNGGULAN",
+      "offer.sub":
+        "Klik salah satu bidang di bawah untuk melihat kesesuaian peran dan kesiapan kerja saya.",
       "roles.admin": "Staff Administrasi",
       "roles.data": "Pengolahan Data",
       "roles.doc": "Document Control",
       "roles.it": "IT &amp; Database",
       "roles.cta": "Hubungi untuk posisi ini →",
-      "edu.heading": "Pendidikan &amp; Organisasi",
-      "edu.gpa": "IPK 3,87 / 4,00",
-      "edu.ubsiSub": "S1 Informatika",
-      "edu.ubsiDesc":
-        "Mempelajari dasar pemrograman, perancangan basis data, pengolahan data, serta pemecahan masalah berbasis teknologi informasi.",
-      "edu.smkYear": "Lulus 2022",
-      "edu.smkSub": "Otomatisasi dan Tata Kelola Perkantoran (OTKP)",
-      "edu.smkDesc":
-        "Fokus pada administrasi perkantoran, kearsipan, korespondensi surat-menyurat, penyusunan laporan, serta aplikasi Microsoft Office.",
-      "edu.smpYear": "Lulus 2019",
-      "edu.sdYear": "Lulus 2016",
-      "edu.orgHeading": "Pengalaman Organisasi",
-      "edu.orgTitle": "Ekstrakurikuler Taekwondo – SMK Jakarta Timur 1",
-      "edu.orgDesc":
-        "Melatih kedisiplinan, ketahanan fisik, sportivitas, dan kerja sama tim melalui latihan rutin serta kegiatan organisasi sekolah.",
-      "cert.heading": "Sertifikasi",
-      "cert.railNote":
-        "Sertifikat kompetensi nasional, jaringan internasional, dan kemampuan bahasa Inggris selama masa kuliah.",
+      "stats.gpa": "IPK S1 Informatika",
+      "stats.toefl": "Skor TOEFL Prediction",
+      "stats.units": "Unit Kompetensi BNSP",
+      "stats.certs": "Sertifikat Resmi",
+      "showcase.heading": "SERTIFIKAT &amp; KOMPETENSI",
+      "showcase.dlAll": "Download CV Lengkap (PDF)",
+      "skills.all": "Semua",
+      "skills.certsOnly": "Sertifikat",
+      "skills.admin": "Administrasi",
+      "skills.tech": "Teknologi &amp; Data",
+      "skills.soft": "Soft Skills",
       "cert.c1Date": "15 Sep 2025",
       "cert.c1Title": "Sertifikat Kompetensi — Analis Program",
       "cert.c1Meta": "No. 62010 2514 0004907 2025 · Berlaku 3 tahun",
@@ -71,11 +62,6 @@
       "cert.downloadBtn": "Unduh PDF",
       "cert.verifyBtn": "Verifikasi ↗",
       "cert.openTab": "Buka di Tab Baru ↗",
-      "skills.heading": "Keahlian",
-      "skills.all": "Semua",
-      "skills.admin": "Administrasi",
-      "skills.tech": "Teknologi &amp; Data",
-      "skills.soft": "Soft Skills",
       "skills.s1Title": "Administrasi &amp; Kearsipan",
       "skills.s1Desc":
         "Pengelolaan dokumen masuk/keluar, pengelompokan arsip fisik maupun digital, serta kerapian dokumentasi kantor.",
@@ -126,13 +112,18 @@
         "Memeriksa ulang setiap hasil pekerjaan untuk menjaga akurasi serta menyelesaikan tugas hingga tuntas.",
       "skills.ss4Extra":
         "Selalu melakukan pengecekan ulang angka, ejaan, dan kelengkapan dokumen sebelum diserahkan kepada atasan atau klien.",
-      "contact.heading": "Kontak",
-      "contact.intro":
-        "Jika profil saya sesuai dengan kebutuhan tim Anda, silakan hubungi saya langsung melalui kontak di bawah ini atau kirim pesan singkat.",
+      "edu.heading": "PENDIDIKAN &amp; ORGANISASI",
+      "edu.smkShort": "Lulus 2022",
+      "edu.gpa": "IPK 3,87 / 4,00",
+      "edu.ubsiSub": "S1 Informatika",
+      "edu.smkYear": "Lulus 2022",
+      "edu.smkSub": "Otomatisasi dan Tata Kelola Perkantoran (OTKP)",
+      "edu.orgTitle": "Ekstrakurikuler Taekwondo – SMK Jakarta Timur 1",
+      "edu.orgShort": "Disiplin, ketahanan fisik, sportivitas, dan kerja sama tim",
+      "contact.heading": "HUBUNGI SAYA",
       "contact.waLbl": "WhatsApp / Telepon",
       "contact.copy": "Salin",
       "contact.addrLbl": "Domisili",
-      "contact.webLbl": "Portofolio Online",
       "contact.tplInterview": "Undangan Interview",
       "contact.tplAdmin": "Lowongan Admin",
       "contact.tplIt": "Lowongan IT / Data",
@@ -141,60 +132,51 @@
       "contact.msgLbl": "Pesan",
       "contact.sendWa": "Kirim via WhatsApp",
       "contact.sendEmail": "Kirim via Email",
-      "footer.top": "Kembali ke atas",
+      "footer.top": "Kembali ke atas ↑",
     },
     en: {
       skip: "Skip to main content",
-      "nav.profile": "Profile",
-      "nav.education": "Education",
+      "nav.about": "About",
+      "nav.focus": "Core Strengths",
       "nav.certificates": "Certificates",
-      "nav.skills": "Skills",
+      "nav.education": "Education",
       "nav.contact": "Contact",
       "nav.print": "Print CV",
-      "hero.kicker": "East Jakarta · Open for full-time opportunities",
-      "hero.role": "B.Sc. in Informatics Fresh Graduate · Office Administration (OTKP)",
+      "hero.greeting": "HELLO, I AM",
+      "hero.role": "B.Sc. Informatics Fresh Graduate · Office Administration (OTKP)",
       "hero.summary":
-        "Informatics graduate from Bina Sarana Informatika University (GPA 3.87/4.00) with a vocational background in Office Automation &amp; Governance (OTKP). Skilled in office administration, data processing, and foundational programming and databases for orderly, efficient operations.",
+        "Informatics graduate from Bina Sarana Informatika University (GPA 3.87/4.00) with a vocational background in Office Automation &amp; Governance (OTKP). Skilled in office administration, data processing, programming, databases, and networking.",
       "hero.wa": "WhatsApp · 0822-9894-9954",
-      "hero.email": "Copy Email",
       "hero.download": "Download CV (PDF)",
-      "hero.caption": "B.Sc. Informatics (GPA 3.87) · Jatinegara, East Jakarta",
-      "profile.heading": "Profile &amp; Details",
-      "profile.p1":
+      "about.heading": "ABOUT ME",
+      "about.p1":
         "I combine administrative discipline from vocational OTKP training with information technology fundamentals from my Informatics degree. I am accustomed to working carefully on document archiving, business correspondence, data entry and processing, and report preparation.",
-      "profile.p2":
-        "Outside academics, participating in Taekwondo built my discipline, endurance, and teamwork. I adapt quickly to company workflows and am ready to contribute professionally.",
-      "profile.dobLbl": "Place, Date of Birth",
-      "profile.dobVal": "Jakarta, November 30, 2004",
-      "profile.phoneLbl": "Phone / WhatsApp",
-      "profile.addrLbl": "Address",
-      "profile.rolesLbl": "Target Roles",
-      "profile.rolesVal":
-        "Administrative Staff, Data Entry &amp; Processing, Document Control, IT Support",
-      "roles.title": "Select a role to see how I fit:",
+      "about.p2":
+        "Outside academics, participating in Taekwondo built my discipline, punctuality, and teamwork. Ready to adapt quickly and contribute from day one.",
+      "about.hireBtn": "Contact Me",
+      "about.dobLbl": "Place, Date of Birth",
+      "about.dobVal": "Jakarta, November 30, 2004",
+      "about.phoneLbl": "Phone / WA",
+      "about.addrLbl": "Address",
+      "offer.heading": "CORE STRENGTHS",
+      "offer.sub":
+        "Click any focus area below to explore how my skills match your team's needs.",
       "roles.admin": "Admin Staff",
       "roles.data": "Data Processing",
       "roles.doc": "Document Control",
       "roles.it": "IT &amp; Database",
       "roles.cta": "Inquire for this role →",
-      "edu.heading": "Education &amp; Organization",
-      "edu.gpa": "GPA 3.87 / 4.00",
-      "edu.ubsiSub": "Bachelor of Informatics (S1)",
-      "edu.ubsiDesc":
-        "Studied programming fundamentals, database design, data processing, and IT problem solving.",
-      "edu.smkYear": "Graduated 2022",
-      "edu.smkSub": "Office Automation &amp; Governance (OTKP)",
-      "edu.smkDesc":
-        "Focused on office administration, archiving, formal correspondence, reporting, and Microsoft Office.",
-      "edu.smpYear": "Graduated 2019",
-      "edu.sdYear": "Graduated 2016",
-      "edu.orgHeading": "Organizational Experience",
-      "edu.orgTitle": "Taekwondo Club – SMK Jakarta Timur 1",
-      "edu.orgDesc":
-        "Built discipline, physical endurance, sportsmanship, and teamwork through regular training and school activities.",
-      "cert.heading": "Certifications",
-      "cert.railNote":
-        "National competency certification, international networking license, and English proficiency earned during university.",
+      "stats.gpa": "Informatics GPA",
+      "stats.toefl": "TOEFL Prediction Score",
+      "stats.units": "BNSP Competency Units",
+      "stats.certs": "Official Certifications",
+      "showcase.heading": "CERTIFICATES &amp; SKILLS",
+      "showcase.dlAll": "Download Full CV (PDF)",
+      "skills.all": "All",
+      "skills.certsOnly": "Certificates",
+      "skills.admin": "Administration",
+      "skills.tech": "Tech &amp; Data",
+      "skills.soft": "Soft Skills",
       "cert.c1Date": "Sep 15, 2025",
       "cert.c1Title": "Competency Certificate — Program Analyst",
       "cert.c1Meta": "No. 62010 2514 0004907 2025 · Valid 3 years",
@@ -214,11 +196,6 @@
       "cert.downloadBtn": "Download PDF",
       "cert.verifyBtn": "Verify ↗",
       "cert.openTab": "Open in New Tab ↗",
-      "skills.heading": "Skills",
-      "skills.all": "All",
-      "skills.admin": "Administration",
-      "skills.tech": "Tech &amp; Data",
-      "skills.soft": "Soft Skills",
       "skills.s1Title": "Administration &amp; Archiving",
       "skills.s1Desc":
         "Managing incoming/outgoing documents, physical and digital filing, and maintaining organized office records.",
@@ -269,13 +246,18 @@
         "Double-checks work for accuracy and follows every assignment through to completion.",
       "skills.ss4Extra":
         "Always reviews numbers, spelling, and document completeness before final submission.",
-      "contact.heading": "Contact",
-      "contact.intro":
-        "If my profile matches what your team is looking for, please reach out directly or send a short message below.",
+      "edu.heading": "EDUCATION &amp; ORGANIZATION",
+      "edu.smkShort": "Graduated 2022",
+      "edu.gpa": "GPA 3.87 / 4.00",
+      "edu.ubsiSub": "Bachelor of Informatics (S1)",
+      "edu.smkYear": "Graduated 2022",
+      "edu.smkSub": "Office Automation &amp; Governance (OTKP)",
+      "edu.orgTitle": "Taekwondo Club – SMK Jakarta Timur 1",
+      "edu.orgShort": "Discipline, physical endurance, sportsmanship &amp; teamwork",
+      "contact.heading": "CONTACT ME",
       "contact.waLbl": "WhatsApp / Phone",
       "contact.copy": "Copy",
       "contact.addrLbl": "Location",
-      "contact.webLbl": "Online Portfolio",
       "contact.tplInterview": "Interview Invite",
       "contact.tplAdmin": "Admin Role",
       "contact.tplIt": "IT / Data Role",
@@ -284,7 +266,7 @@
       "contact.msgLbl": "Message",
       "contact.sendWa": "Send via WhatsApp",
       "contact.sendEmail": "Send via Email",
-      "footer.top": "Back to top",
+      "footer.top": "Back to top ↑",
     },
   };
 
@@ -347,6 +329,61 @@
         tags: ["BNSP Program Analyst", "MikroTik MTCNA", "SQL & Databases"],
         message:
           "Hello Muhammad Dhafa Mahardhika, we have an IT / Database Support opening and find your BNSP & MTCNA certifications very relevant.",
+      },
+    },
+  };
+
+  const EDU_DATA = {
+    id: {
+      ubsi: {
+        period: "2022 – 2026",
+        title: "Universitas Bina Sarana Informatika (UBSI)",
+        sub: "S1 Informatika · IPK 3,87 / 4,00",
+        desc: "Mempelajari dasar pemrograman, perancangan basis data, pengolahan data, serta pemecahan masalah berbasis teknologi informasi. Meraih sertifikasi kompetensi BNSP Analis Program, MikroTik MTCNA, dan TOEFL Prediction 577.",
+      },
+      smk: {
+        period: "Lulus 2022",
+        title: "SMK Jakarta Timur 1",
+        sub: "Otomatisasi dan Tata Kelola Perkantoran (OTKP)",
+        desc: "Mendalami administrasi perkantoran, pengelolaan arsip fisik maupun digital, korespondensi surat-menyurat resmi, penyusunan laporan, serta aplikasi perkantoran Microsoft Word, Excel, dan PowerPoint.",
+      },
+      taekwondo: {
+        period: "2017 – 2019",
+        title: "Ekstrakurikuler Taekwondo – SMK Jakarta Timur 1",
+        sub: "Pengalaman Organisasi & Pembinaan Karakter",
+        desc: "Melatih kedisiplinan, ketepatan waktu, ketahanan fisik, sportivitas, serta kemampuan berkoordinasi dan bekerja sama dalam tim secara konsisten.",
+      },
+      smp: {
+        period: "2016 – 2019",
+        title: "SMP Citayam Plus & SD Pelita Atsiri Permai",
+        sub: "Pendidikan Dasar & Menengah Pertama",
+        desc: "Menyelesaikan pendidikan menengah pertama di SMP Citayam Plus (Lulus 2019) dan pendidikan dasar di SD Pelita Atsiri Permai (Lulus 2016).",
+      },
+    },
+    en: {
+      ubsi: {
+        period: "2022 – 2026",
+        title: "Universitas Bina Sarana Informatika (UBSI)",
+        sub: "Bachelor of Informatics (S1) · GPA 3.87 / 4.00",
+        desc: "Studied programming fundamentals, database design, data processing, and IT problem solving. Earned BNSP Program Analyst, MikroTik MTCNA, and TOEFL Prediction 577 certifications.",
+      },
+      smk: {
+        period: "Graduated 2022",
+        title: "SMK Jakarta Timur 1",
+        sub: "Office Automation & Governance (OTKP)",
+        desc: "Trained in office administration, physical and digital archiving, formal correspondence, reporting, and productivity tools including Microsoft Word, Excel, and PowerPoint.",
+      },
+      taekwondo: {
+        period: "2017 – 2019",
+        title: "Taekwondo Club – SMK Jakarta Timur 1",
+        sub: "Organizational Experience & Character Building",
+        desc: "Cultivated personal discipline, punctuality, physical endurance, sportsmanship, and consistent teamwork through regular training.",
+      },
+      smp: {
+        period: "2016 – 2019",
+        title: "SMP Citayam Plus & SD Pelita Atsiri Permai",
+        sub: "Primary & Junior High Education",
+        desc: "Graduated from SMP Citayam Plus in 2019 and SD Pelita Atsiri Permai in 2016.",
       },
     },
   };
@@ -461,7 +498,7 @@
       admin:
         "Halo Muhammad Dhafa Mahardhika, kami memiliki kebutuhan untuk posisi Staff Administrasi / Document Control dan ingin mendiskusikan kualifikasi Anda.",
       it:
-        "Halo Muhammad Dhafa Mahardhika, kami sedang membuka posisi Data Entry / IT Support dan melihat latar belakang S1 Informatika Anda sangat relevan.",
+        "Halo Muhammad Dhafa Mahardhika, kami sedang membuka posisi Data Entry / IT Support dan melihat latar belakang S1 Informatika serta sertifikasi Anda sangat relevan.",
     },
     en: {
       interview:
@@ -469,12 +506,13 @@
       admin:
         "Hello Muhammad Dhafa Mahardhika, we have an opening for an Administrative Staff / Document Control role and would like to connect.",
       it:
-        "Hello Muhammad Dhafa Mahardhika, we are hiring for a Data / IT Support role and find your Informatics background very relevant.",
+        "Hello Muhammad Dhafa Mahardhika, we are hiring for a Data / IT Support role and find your Informatics degree and certifications very relevant.",
     },
   };
 
   let currentLang = localStorage.getItem("portfolio_lang") || "id";
   let currentRole = "admin";
+  let currentEdu = "ubsi";
   let currentFilter = "all";
   const root = document.documentElement;
   const toastEl = document.getElementById("toast");
@@ -513,7 +551,7 @@
     const summaryEl = document.getElementById("role-summary");
     const tagsEl = document.getElementById("role-tags");
 
-    document.querySelectorAll(".role-tab").forEach((tab) => {
+    document.querySelectorAll(".pillar-circle-item").forEach((tab) => {
       const active = tab.getAttribute("data-role") === currentRole;
       tab.classList.toggle("active", active);
       tab.setAttribute("aria-selected", String(active));
@@ -531,18 +569,40 @@
     }
   }
 
+  function renderEduSpotlight(eduKey) {
+    currentEdu = EDU_DATA[currentLang][eduKey] ? eduKey : "ubsi";
+    const data = EDU_DATA[currentLang][currentEdu];
+    const periodEl = document.getElementById("edu-spot-period");
+    const titleEl = document.getElementById("edu-spot-title");
+    const subEl = document.getElementById("edu-spot-sub");
+    const descEl = document.getElementById("edu-spot-desc");
+
+    document.querySelectorAll(".edu-pill").forEach((pill) => {
+      const active = pill.getAttribute("data-edu") === currentEdu;
+      pill.classList.toggle("active", active);
+      pill.setAttribute("aria-selected", String(active));
+    });
+
+    if (periodEl) periodEl.textContent = data.period;
+    if (titleEl) titleEl.textContent = data.title;
+    if (subEl) subEl.textContent = data.sub;
+    if (descEl) descEl.textContent = data.desc;
+  }
+
   function updateSkillsCounter(visibleCount, totalCount) {
     const counterEl = document.getElementById("skills-counter");
     if (!counterEl) return;
     counterEl.textContent =
       currentLang === "id"
-        ? `Menampilkan ${visibleCount} dari ${totalCount} keahlian (klik untuk detail)`
-        : `Showing ${visibleCount} of ${totalCount} skills (click for details)`;
+        ? `Menampilkan ${visibleCount} dari ${totalCount} keahlian (klik item untuk melihat detail)`
+        : `Showing ${visibleCount} of ${totalCount} skills (click any item for details)`;
   }
 
-  function applySkillFilter(filter) {
+  function applyShowcaseFilter(filter) {
     currentFilter = filter || "all";
-    const filterBtns = document.querySelectorAll(".tab-btn");
+    const certGrid = document.getElementById("cert-grid");
+    const skillsBlock = document.getElementById("keahlian");
+    const filterBtns = document.querySelectorAll(".filter-tab");
     const skillItems = document.querySelectorAll(".skill-item");
 
     filterBtns.forEach((item) => {
@@ -550,6 +610,12 @@
       item.classList.toggle("active", active);
       item.setAttribute("aria-selected", String(active));
     });
+
+    const showCerts = currentFilter === "all" || currentFilter === "cert";
+    const showSkills = currentFilter !== "cert";
+
+    if (certGrid) certGrid.classList.toggle("is-hidden", !showCerts);
+    if (skillsBlock) skillsBlock.classList.toggle("is-hidden", !showSkills);
 
     let visibleCount = 0;
     skillItems.forEach((item) => {
@@ -581,7 +647,8 @@
 
     updateThemeButtonMeta();
     renderRolePanel(currentRole);
-    applySkillFilter(currentFilter);
+    renderEduSpotlight(currentEdu);
+    applyShowcaseFilter(currentFilter);
 
     const nameInput = document.getElementById("sender-name");
     const companyInput = document.getElementById("sender-company");
@@ -607,7 +674,6 @@
     updateThemeButtonMeta();
   }
 
-  // Init theme & language
   applyTheme(localStorage.getItem("portfolio_theme") || "light");
   applyLanguage(currentLang);
 
@@ -641,8 +707,8 @@
     });
   }
 
-  // Role Fit Explorer interactions
-  document.querySelectorAll(".role-tab").forEach((tab) => {
+  // Band 3: Role Pillars
+  document.querySelectorAll(".pillar-circle-item").forEach((tab) => {
     tab.addEventListener("click", () => {
       renderRolePanel(tab.getAttribute("data-role"));
     });
@@ -666,10 +732,10 @@
     });
   }
 
-  // Skills filter & expandable items
-  document.querySelectorAll(".tab-btn").forEach((btn) => {
+  // Band 5: Showcase Filters & Skill Expand
+  document.querySelectorAll(".filter-tab").forEach((btn) => {
     btn.addEventListener("click", () => {
-      applySkillFilter(btn.getAttribute("data-filter"));
+      applyShowcaseFilter(btn.getAttribute("data-filter"));
     });
   });
 
@@ -690,7 +756,14 @@
     });
   });
 
-  // Generic copy buttons (Email & WhatsApp)
+  // Band 6: Education Spotlight Selector
+  document.querySelectorAll(".edu-pill").forEach((pill) => {
+    pill.addEventListener("click", () => {
+      renderEduSpotlight(pill.getAttribute("data-edu"));
+    });
+  });
+
+  // Copy buttons
   document.querySelectorAll(".copy-btn").forEach((btn) => {
     btn.addEventListener("click", async () => {
       const val = btn.getAttribute("data-copy") || "";
@@ -711,7 +784,7 @@
     });
   });
 
-  // Download CV feedback toast
+  // Download CV toast
   const downloadBtn = document.getElementById("download-cv-btn");
   if (downloadBtn) {
     downloadBtn.addEventListener("click", () => {
@@ -789,9 +862,9 @@
     if (event.key === "Escape") closeCertModal();
   });
 
-  // Quick message template chips
+  // Contact form quick templates & submit
   const msgTextarea = document.getElementById("sender-message");
-  const tplBtns = document.querySelectorAll(".tpl-btn");
+  const tplBtns = document.querySelectorAll(".tpl-btn-dark");
   tplBtns.forEach((btn) => {
     btn.addEventListener("click", () => {
       const key = btn.getAttribute("data-tpl");
@@ -803,7 +876,6 @@
     });
   });
 
-  // Contact form composer
   function buildComposedMessage() {
     const name = (document.getElementById("sender-name")?.value || "").trim();
     const company = (document.getElementById("sender-company")?.value || "").trim();
