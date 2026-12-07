@@ -40,6 +40,7 @@
       <nav class="site-nav" id="nav-menu" aria-label="Navigasi">
         <a href="#profil" data-i18n="nav.profile">Profil</a>
         <a href="#pendidikan" data-i18n="nav.education">Pendidikan</a>
+        <a href="#sertifikat" data-i18n="nav.certificates">Sertifikat</a>
         <a href="#keahlian" data-i18n="nav.skills">Keahlian</a>
         <a href="#kontak" data-i18n="nav.contact">Kontak</a>
       </nav>
@@ -268,6 +269,125 @@
       </div>
     </section>
 
+    <!-- Section: Sertifikat & Lisensi -->
+    <section class="section-block" id="sertifikat">
+      <div class="section-rail">
+        <h2 data-i18n="cert.heading">Sertifikasi</h2>
+        <p class="rail-note" data-i18n="cert.railNote">
+          Sertifikat kompetensi nasional, jaringan internasional, dan kemampuan bahasa Inggris selama masa kuliah.
+        </p>
+      </div>
+
+      <div class="section-body">
+        <div class="cert-grid">
+          <article class="cert-card">
+            <div class="cert-top">
+              <span class="cert-issuer">BNSP · LSP UBSI</span>
+              <span class="cert-date" data-i18n="cert.c1Date">15 Sep 2025</span>
+            </div>
+            <h3 class="cert-title" data-i18n="cert.c1Title">Sertifikat Kompetensi — Analis Program</h3>
+            <p class="cert-meta" data-i18n="cert.c1Meta">
+              No. 62010 2514 0004907 2025 · Berlaku 3 tahun
+            </p>
+            <p class="cert-desc" data-i18n="cert.c1Desc">
+              Sertifikasi kompetensi nasional bidang Pengembang Perangkat Lunak mencakup 10 unit kompetensi: SQL, akses basis data, algoritma pemrograman, dokumentasi kode, debugging, code review, serta pengujian unit &amp; integrasi.
+            </p>
+            <div class="cert-actions">
+              <button
+                type="button"
+                class="cert-btn cert-btn-primary cert-preview-btn"
+                data-cert="bnsp"
+                data-i18n="cert.previewBtn"
+              >
+                Lihat Sertifikat
+              </button>
+              <a
+                href="Sertifikat/Analis%20Program.pdf"
+                download="Sertifikat-BNSP-Analis-Program.pdf"
+                class="cert-btn"
+                data-i18n="cert.downloadBtn"
+              >
+                Unduh PDF
+              </a>
+            </div>
+          </article>
+
+          <article class="cert-card">
+            <div class="cert-top">
+              <span class="cert-issuer">MikroTik · Latvia</span>
+              <span class="cert-date" data-i18n="cert.c2Date">9 Agu 2025</span>
+            </div>
+            <h3 class="cert-title">MikroTik Certified Network Associate (MTCNA)</h3>
+            <p class="cert-meta" data-i18n="cert.c2Meta">
+              ID: 2508NA3073 · Berlaku 3 tahun
+            </p>
+            <p class="cert-desc" data-i18n="cert.c2Desc">
+              Sertifikasi resmi jaringan komputer internasional dari Mikrotīkls SIA yang memvalidasi pemahaman konfigurasi dasar jaringan, routing, firewall, serta manajemen perangkat MikroTik.
+            </p>
+            <div class="cert-actions">
+              <button
+                type="button"
+                class="cert-btn cert-btn-primary cert-preview-btn"
+                data-cert="mtcna"
+                data-i18n="cert.previewBtn"
+              >
+                Lihat Sertifikat
+              </button>
+              <a
+                href="Sertifikat/MTCNA.pdf"
+                download="Sertifikat-MTCNA-Muhammad-Dhafa.pdf"
+                class="cert-btn"
+                data-i18n="cert.downloadBtn"
+              >
+                Unduh PDF
+              </a>
+              <a
+                href="https://mikrotik.com/certificates"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cert-link"
+                data-i18n="cert.verifyBtn"
+              >
+                Verifikasi ↗
+              </a>
+            </div>
+          </article>
+
+          <article class="cert-card">
+            <div class="cert-top">
+              <span class="cert-issuer" data-i18n="cert.c3Issuer">Lembaga Bahasa UBSI</span>
+              <span class="cert-date" data-i18n="cert.c3Date">1 Mar 2026</span>
+            </div>
+            <h3 class="cert-title" data-i18n="cert.c3Title">TOEFL Prediction Test — Skor 577</h3>
+            <p class="cert-meta" data-i18n="cert.c3Meta">
+              Listening 53 · Structure 60 · Reading 60
+            </p>
+            <p class="cert-desc" data-i18n="cert.c3Desc">
+              Mengukur kemampuan pemahaman bahasa Inggris akademik dan profesional dengan hasil total 577, mencerminkan penguasaan tata bahasa tulis dan pemahaman bacaan tingkat lanjut.
+            </p>
+            <div class="cert-actions">
+              <button
+                type="button"
+                class="cert-btn cert-btn-primary cert-preview-btn"
+                data-cert="toefl"
+                data-i18n="cert.previewBtn"
+              >
+                Lihat Sertifikat
+              </button>
+              <a
+                href="Sertifikat/SertifikatDigitalBahasa_20261026_102324.pdf"
+                download="Sertifikat-TOEFL-577-Muhammad-Dhafa.pdf"
+                class="cert-btn"
+                data-i18n="cert.downloadBtn"
+              >
+                Unduh PDF
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- Section: Keahlian & Soft Skills -->
     <section class="section-block" id="keahlian">
       <div class="section-rail">
@@ -452,6 +572,39 @@
   </footer>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Certificate Preview Modal -->
+  <div class="cert-modal" id="cert-modal" role="dialog" aria-modal="true" aria-labelledby="modal-cert-title" hidden>
+    <div class="cert-modal-backdrop" id="cert-modal-backdrop"></div>
+    <div class="cert-modal-dialog">
+      <div class="cert-modal-head">
+        <div>
+          <span class="cert-modal-issuer" id="modal-cert-issuer"></span>
+          <h3 id="modal-cert-title"></h3>
+        </div>
+        <button type="button" class="cert-modal-close" id="cert-modal-close" aria-label="Tutup">✕</button>
+      </div>
+
+      <div class="cert-modal-body">
+        <p class="cert-modal-meta" id="modal-cert-meta"></p>
+        <p class="cert-modal-desc" id="modal-cert-desc"></p>
+        <ul class="cert-modal-points" id="modal-cert-points"></ul>
+
+        <div class="cert-modal-viewer">
+          <iframe id="modal-cert-frame" title="Pratinjau Sertifikat PDF"></iframe>
+        </div>
+      </div>
+
+      <div class="cert-modal-foot">
+        <a id="modal-cert-open" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline" data-i18n="cert.openTab">
+          Buka di Tab Baru ↗
+        </a>
+        <a id="modal-cert-download" href="#" download class="btn btn-solid" data-i18n="cert.downloadBtn">
+          Unduh PDF
+        </a>
+      </div>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>

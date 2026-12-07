@@ -4,6 +4,7 @@
       skip: "Lewati ke konten utama",
       "nav.profile": "Profil",
       "nav.education": "Pendidikan",
+      "nav.certificates": "Sertifikat",
       "nav.skills": "Keahlian",
       "nav.contact": "Kontak",
       "nav.print": "Cetak CV",
@@ -48,6 +49,28 @@
       "edu.orgTitle": "Ekstrakurikuler Taekwondo – SMK Jakarta Timur 1",
       "edu.orgDesc":
         "Melatih kedisiplinan, ketahanan fisik, sportivitas, dan kerja sama tim melalui latihan rutin serta kegiatan organisasi sekolah.",
+      "cert.heading": "Sertifikasi",
+      "cert.railNote":
+        "Sertifikat kompetensi nasional, jaringan internasional, dan kemampuan bahasa Inggris selama masa kuliah.",
+      "cert.c1Date": "15 Sep 2025",
+      "cert.c1Title": "Sertifikat Kompetensi — Analis Program",
+      "cert.c1Meta": "No. 62010 2514 0004907 2025 · Berlaku 3 tahun",
+      "cert.c1Desc":
+        "Sertifikasi kompetensi nasional bidang Pengembang Perangkat Lunak mencakup 10 unit kompetensi: SQL, akses basis data, algoritma pemrograman, dokumentasi kode, debugging, code review, serta pengujian unit &amp; integrasi.",
+      "cert.c2Date": "9 Agu 2025",
+      "cert.c2Meta": "ID: 2508NA3073 · Berlaku 3 tahun",
+      "cert.c2Desc":
+        "Sertifikasi resmi jaringan komputer internasional dari Mikrotīkls SIA yang memvalidasi pemahaman konfigurasi dasar jaringan, routing, firewall, serta manajemen perangkat MikroTik.",
+      "cert.c3Issuer": "Lembaga Bahasa UBSI",
+      "cert.c3Date": "1 Mar 2026",
+      "cert.c3Title": "TOEFL Prediction Test — Skor 577",
+      "cert.c3Meta": "Listening 53 · Structure 60 · Reading 60",
+      "cert.c3Desc":
+        "Mengukur kemampuan pemahaman bahasa Inggris akademik dan profesional dengan hasil total 577, mencerminkan penguasaan tata bahasa tulis dan pemahaman bacaan tingkat lanjut.",
+      "cert.previewBtn": "Lihat Sertifikat",
+      "cert.downloadBtn": "Unduh PDF",
+      "cert.verifyBtn": "Verifikasi ↗",
+      "cert.openTab": "Buka di Tab Baru ↗",
       "skills.heading": "Keahlian",
       "skills.all": "Semua",
       "skills.admin": "Administrasi",
@@ -124,6 +147,7 @@
       skip: "Skip to main content",
       "nav.profile": "Profile",
       "nav.education": "Education",
+      "nav.certificates": "Certificates",
       "nav.skills": "Skills",
       "nav.contact": "Contact",
       "nav.print": "Print CV",
@@ -168,6 +192,28 @@
       "edu.orgTitle": "Taekwondo Club – SMK Jakarta Timur 1",
       "edu.orgDesc":
         "Built discipline, physical endurance, sportsmanship, and teamwork through regular training and school activities.",
+      "cert.heading": "Certifications",
+      "cert.railNote":
+        "National competency certification, international networking license, and English proficiency earned during university.",
+      "cert.c1Date": "Sep 15, 2025",
+      "cert.c1Title": "Competency Certificate — Program Analyst",
+      "cert.c1Meta": "No. 62010 2514 0004907 2025 · Valid 3 years",
+      "cert.c1Desc":
+        "National software development certification by BNSP covering 10 competency units: SQL, database access, programming algorithms, code documentation, debugging, code review, and unit &amp; integration testing.",
+      "cert.c2Date": "Aug 9, 2025",
+      "cert.c2Meta": "ID: 2508NA3073 · Valid 3 years",
+      "cert.c2Desc":
+        "Official international networking certification by Mikrotīkls SIA validating core network configuration, routing, firewall, and MikroTik RouterOS management.",
+      "cert.c3Issuer": "UBSI Language Center",
+      "cert.c3Date": "Mar 1, 2026",
+      "cert.c3Title": "TOEFL Prediction Test — Score 577",
+      "cert.c3Meta": "Listening 53 · Structure 60 · Reading 60",
+      "cert.c3Desc":
+        "Assesses academic and professional English proficiency with a total score of 577, demonstrating strong written grammar and reading comprehension.",
+      "cert.previewBtn": "View Certificate",
+      "cert.downloadBtn": "Download PDF",
+      "cert.verifyBtn": "Verify ↗",
+      "cert.openTab": "Open in New Tab ↗",
       "skills.heading": "Skills",
       "skills.all": "All",
       "skills.admin": "Administration",
@@ -267,10 +313,10 @@
       },
       it: {
         summary:
-          "Sebagai lulusan S1 Informatika, saya memahami dasar pemrograman, struktur basis data, dan alur sistem informasi—mudah beradaptasi dengan tools internal serta membantu dukungan teknis dasar.",
-        tags: ["Dasar Pemrograman", "Basis Data", "Adaptif Software"],
+          "Sebagai lulusan S1 Informatika dengan sertifikasi BNSP Analis Program (SQL & basis data) dan MikroTik MTCNA, saya memahami dasar pemrograman, jaringan, dan sistem informasi untuk mendukung kebutuhan teknis tim.",
+        tags: ["BNSP Analis Program", "MikroTik MTCNA", "SQL & Basis Data"],
         message:
-          "Halo Muhammad Dhafa Mahardhika, kami membuka kesempatan untuk posisi IT / Database Support dan ingin mengundang Anda berdiskusi.",
+          "Halo Muhammad Dhafa Mahardhika, kami membuka kesempatan untuk posisi IT / Database Support dan melihat sertifikasi BNSP & MTCNA Anda sangat relevan.",
       },
     },
     en: {
@@ -297,10 +343,113 @@
       },
       it: {
         summary:
-          "As a Bachelor of Informatics graduate, I understand programming logic, relational databases, and information systems—adapting quickly to internal software and basic IT support tasks.",
-        tags: ["Programming Basics", "Databases", "Fast Tool Adoption"],
+          "As a Bachelor of Informatics graduate holding BNSP Program Analyst (SQL & databases) and MikroTik MTCNA certifications, I bring verified foundations in programming, networking, and IT support.",
+        tags: ["BNSP Program Analyst", "MikroTik MTCNA", "SQL & Databases"],
         message:
-          "Hello Muhammad Dhafa Mahardhika, we have an IT / Database Support opening and would love to discuss your profile.",
+          "Hello Muhammad Dhafa Mahardhika, we have an IT / Database Support opening and find your BNSP & MTCNA certifications very relevant.",
+      },
+    },
+  };
+
+  const CERT_DATA = {
+    id: {
+      bnsp: {
+        issuer: "BNSP · LSP Universitas Bina Sarana Informatika",
+        title: "Sertifikat Kompetensi — Analis Program (Program Analyst)",
+        meta: "No. 62010 2514 0004907 2025 · No. Reg. TIK.1241.03662 2025 · Terbit 15 September 2025 (Berlaku 3 tahun)",
+        desc: "Diterbitkan atas nama Badan Nasional Sertifikasi Profesi (BNSP) pada bidang Pengembang Perangkat Lunak dengan 10 unit kompetensi teruji:",
+        points: [
+          "Menganalisis Skalabilitas Perangkat Lunak",
+          "Menggunakan SQL",
+          "Menerapkan Akses Basis Data",
+          "Mengimplementasikan Algoritma Pemrograman",
+          "Membuat Dokumen Kode Program",
+          "Melakukan Debugging",
+          "Melakukan Profiling Program",
+          "Menerapkan Code Review",
+          "Melaksanakan Pengujian Unit Program",
+          "Melaksanakan Pengujian Integrasi Program",
+        ],
+        file: "Sertifikat/Analis%20Program.pdf",
+        downloadName: "Sertifikat-BNSP-Analis-Program.pdf",
+      },
+      mtcna: {
+        issuer: "Mikrotīkls SIA (Riga, Latvia)",
+        title: "MikroTik Certified Network Associate (MTCNA)",
+        meta: "Nomor Sertifikat: 2508NA3073 · Terbit 9 Agustus 2025 (Berlaku 3 tahun) · Verifikasi: mikrotik.com/certificates",
+        desc: "Sertifikasi resmi tingkat internasional yang menyatakan kompetensi dalam konfigurasi serta administrasi jaringan menggunakan RouterOS:",
+        points: [
+          "Konfigurasi dasar RouterOS & akses jaringan",
+          "Routing statis & manajemen IP addressing",
+          "Firewall filter, NAT, dan keamanan dasar jaringan",
+          "Manajemen bandwidth (QoS), DHCP, dan wireless dasar",
+        ],
+        file: "Sertifikat/MTCNA.pdf",
+        downloadName: "Sertifikat-MTCNA-Muhammad-Dhafa.pdf",
+      },
+      toefl: {
+        issuer: "Lembaga Bahasa Universitas Bina Sarana Informatika",
+        title: "TOEFL Prediction Test — Skor Total 577",
+        meta: "Terbit 1 Maret 2026 · Jakarta · Ditandatangani Kepala Lembaga Bahasa UBSI",
+        desc: "Hasil evaluasi kemampuan bahasa Inggris akademik dan profesional dengan rincian skor per bagian:",
+        points: [
+          "Listening Comprehension: 53",
+          "Structure and Written Expression: 60",
+          "Reading Comprehension: 60",
+          "Total Score: 577",
+        ],
+        file: "Sertifikat/SertifikatDigitalBahasa_20261026_102324.pdf",
+        downloadName: "Sertifikat-TOEFL-577-Muhammad-Dhafa.pdf",
+      },
+    },
+    en: {
+      bnsp: {
+        issuer: "BNSP · LSP Universitas Bina Sarana Informatika",
+        title: "Certificate of Competence — Program Analyst",
+        meta: "No. 62010 2514 0004907 2025 · Reg. No. TIK.1241.03662 2025 · Issued Sep 15, 2025 (Valid 3 years)",
+        desc: "Issued on behalf of the Indonesian Professional Certification Authority (BNSP) in Software Development covering 10 verified competency units:",
+        points: [
+          "Analyze Software Scalability",
+          "Use SQL",
+          "Implement Database Access",
+          "Implement Programming Algorithms",
+          "Create Program Code Documentation",
+          "Perform Debugging",
+          "Perform Program Profiling",
+          "Apply Code Review",
+          "Execute Program Unit Testing",
+          "Execute Program Integration Testing",
+        ],
+        file: "Sertifikat/Analis%20Program.pdf",
+        downloadName: "Sertifikat-BNSP-Analis-Program.pdf",
+      },
+      mtcna: {
+        issuer: "Mikrotīkls SIA (Riga, Latvia)",
+        title: "MikroTik Certified Network Associate (MTCNA)",
+        meta: "Certificate No: 2508NA3073 · Issued Aug 9, 2025 (Valid 3 years) · Verify: mikrotik.com/certificates",
+        desc: "Official international networking certification validating practical competency in RouterOS setup and network administration:",
+        points: [
+          "Basic RouterOS configuration & network access",
+          "Static routing & IP addressing management",
+          "Firewall filtering, NAT & foundational security",
+          "Bandwidth management (QoS), DHCP & basic wireless",
+        ],
+        file: "Sertifikat/MTCNA.pdf",
+        downloadName: "Sertifikat-MTCNA-Muhammad-Dhafa.pdf",
+      },
+      toefl: {
+        issuer: "Language Center — Bina Sarana Informatika University",
+        title: "TOEFL Prediction Test — Total Score 577",
+        meta: "Issued March 1, 2026 · Jakarta · Certified by Head of UBSI Language Center",
+        desc: "Evaluation of academic and professional English proficiency with detailed section scores:",
+        points: [
+          "Listening Comprehension: 53",
+          "Structure and Written Expression: 60",
+          "Reading Comprehension: 60",
+          "Total Score: 577",
+        ],
+        file: "Sertifikat/SertifikatDigitalBahasa_20261026_102324.pdf",
+        downloadName: "Sertifikat-TOEFL-577-Muhammad-Dhafa.pdf",
       },
     },
   };
@@ -575,6 +724,69 @@
   // Print CV
   document.querySelectorAll(".print-trigger").forEach((btn) => {
     btn.addEventListener("click", () => window.print());
+  });
+
+  // Certificate Preview Modal
+  const certModal = document.getElementById("cert-modal");
+  const certCloseBtn = document.getElementById("cert-modal-close");
+  const certBackdrop = document.getElementById("cert-modal-backdrop");
+  const certFrame = document.getElementById("modal-cert-frame");
+
+  function openCertModal(certKey) {
+    if (!certModal || !CERT_DATA[currentLang][certKey]) return;
+    const item = CERT_DATA[currentLang][certKey];
+
+    const issuerEl = document.getElementById("modal-cert-issuer");
+    const titleEl = document.getElementById("modal-cert-title");
+    const metaEl = document.getElementById("modal-cert-meta");
+    const descEl = document.getElementById("modal-cert-desc");
+    const pointsEl = document.getElementById("modal-cert-points");
+    const openEl = document.getElementById("modal-cert-open");
+    const dlEl = document.getElementById("modal-cert-download");
+
+    if (issuerEl) issuerEl.textContent = item.issuer;
+    if (titleEl) titleEl.textContent = item.title;
+    if (metaEl) metaEl.textContent = item.meta;
+    if (descEl) descEl.textContent = item.desc;
+    if (pointsEl) {
+      pointsEl.innerHTML = "";
+      item.points.forEach((pt) => {
+        const li = document.createElement("li");
+        li.textContent = pt;
+        pointsEl.appendChild(li);
+      });
+    }
+    if (openEl) openEl.setAttribute("href", item.file);
+    if (dlEl) {
+      dlEl.setAttribute("href", item.file);
+      dlEl.setAttribute("download", item.downloadName);
+    }
+    if (certFrame) {
+      certFrame.setAttribute("src", `${item.file}#view=FitH`);
+    }
+
+    certModal.hidden = false;
+    document.body.style.overflow = "hidden";
+    if (certCloseBtn) certCloseBtn.focus();
+  }
+
+  function closeCertModal() {
+    if (!certModal || certModal.hidden) return;
+    certModal.hidden = true;
+    document.body.style.overflow = "";
+    if (certFrame) certFrame.setAttribute("src", "about:blank");
+  }
+
+  document.querySelectorAll(".cert-preview-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      openCertModal(btn.getAttribute("data-cert"));
+    });
+  });
+
+  if (certCloseBtn) certCloseBtn.addEventListener("click", closeCertModal);
+  if (certBackdrop) certBackdrop.addEventListener("click", closeCertModal);
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") closeCertModal();
   });
 
   // Quick message template chips
