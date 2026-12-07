@@ -55,6 +55,7 @@ a {
 img {
   display: block;
   max-width: 100%;
+  height: auto;
 }
 
 button,
@@ -234,8 +235,8 @@ textarea {
 /* Hero */
 .hero {
   display: grid;
-  grid-template-columns: 1fr 240px;
-  gap: 3rem;
+  grid-template-columns: 1fr 215px;
+  gap: 2.75rem;
   align-items: start;
   padding: 4rem 0 3.5rem;
 }
@@ -326,12 +327,12 @@ textarea {
 
 .hero-photo img {
   width: 100%;
-  aspect-ratio: 3 / 4;
-  object-fit: cover;
-  object-position: top center;
-  border-radius: 6px;
+  height: auto;
+  display: block;
+  border-radius: 10px;
   border: 1px solid var(--line);
   background: var(--surface);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
 }
 
 .hero-photo figcaption {
@@ -1100,7 +1101,7 @@ textarea {
   }
 
   .hero-photo {
-    max-width: 175px;
+    max-width: 165px;
     margin-inline: auto;
     text-align: center;
     order: -1;
@@ -1239,7 +1240,7 @@ textarea {
   }
 
   .hero-photo {
-    max-width: 148px;
+    max-width: 155px;
   }
 
   .hero-photo figcaption {
@@ -1506,17 +1507,16 @@ textarea {
 
   .hero-photo {
     order: 0;
-    max-width: 74pt;
+    max-width: 72pt;
     margin: 0;
   }
 
   .hero-photo img {
-    width: 74pt;
-    height: 96pt;
-    object-fit: cover;
-    object-position: top center;
+    width: 72pt;
+    height: auto;
     border-radius: 3pt;
     border: 1pt solid #cbd5e1;
+    box-shadow: none;
   }
 
   /* Print Sections */
